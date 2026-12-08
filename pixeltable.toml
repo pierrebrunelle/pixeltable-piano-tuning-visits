@@ -1,0 +1,13 @@
+# Pixeltable project configuration (https://docs.pixeltable.com).
+# Entry 1 is your local database. Entry 2 is a Pixeltable Cloud database:
+# replace 'pxt://<your-org>:<your-db>' with your own org and database before `pxt db update`.
+
+[pixeltable]
+
+[[pixeltable.database]]
+name = 'local'
+exclude = ['logs/**', '__pycache__/**', 'publish/**', 'report/**', 'output/**', 'probe_*', 'repro_*', 'scratch*']
+
+[[pixeltable.database]]
+name = 'pxt://<your-org>:<your-db>'
+exclude = ['logs/**', '__pycache__/**', 'publish/**', 'report/**', 'output/**', 'probe_*', 'repro_*', 'scratch*']

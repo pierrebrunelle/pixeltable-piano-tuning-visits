@@ -1,0 +1,5 @@
+piano_id,make,model,venue,keyboard_photo,marked_box
+P01,Steinway & Sons,Model B,Harbor Hall,"data/photos/P01.png","[60, 20, 40, 80]"
+P02,Yamaha,U3,Maple Street Studio,"data/photos/P02.png","[150, 20, 40, 80]"
+P03,Bösendorfer,280VC,City Conservatory,"data/photos/P03.png","[250, 20, 40, 80]"
+P04,Kawai,K-300,Riverside Chapel,"data/photos/P04.png","[110, 20, 40, 80]"

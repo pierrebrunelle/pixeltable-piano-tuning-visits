@@ -1,0 +1,5 @@
+[
+  {"visit_id": "V001", "corrected_transcript": "Middle C is about 10 cents flat, and the bass strings buzz on the low E.", "condition": "adjust", "reviewer": "Lena"},
+  {"visit_id": "V002", "corrected_transcript": "The tuning held well since spring. Two keys in the treble feel a little heavy.", "condition": "stable", "reviewer": "Lena"},
+  {"visit_id": "V003", "corrected_transcript": "Humidity damaged the soundboard. Several pins are loose and the pitch drifts.", "condition": "repair", "reviewer": "Marco"}
+]

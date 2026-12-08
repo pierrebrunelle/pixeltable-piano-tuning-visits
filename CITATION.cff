@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use or adapt this example app, please cite it using these metadata."
+type: software
+title: "piano tuning visits labeling round-trip built with Pixeltable"
+abstract: "Piano-tuning visit labels: transcribe technicians' voice memos with Whisper, export the visits to a SQL database or CSV for reviewers, import the labels back, and diff or revert each batch by table version."
+authors:
+  - given-names: "Pierre"
+    family-names: "Brunelle"
+repository-code: "https://github.com/pierrebrunelle/pixeltable-piano-tuning-visits"
+url: "https://pierrebrunelle.github.io/awesome-pixeltable-apps/"
+license: Apache-2.0
+version: "0.1.0"
+date-released: 2026-12-08
+keywords:
+  - "pixeltable"
+  - "pixeltable-example"
+  - "python"
+  - "data-labeling"
+  - "piano-tuning"
+  - "whisper"
+  - "sqlite"
+  - "data-versioning"
+  - "multimodal"
+  - "ai"

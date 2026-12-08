@@ -1,0 +1,5 @@
+[
+  {"visit_id": "V003", "corrected_transcript": "Humidity damaged the soundboard. Several pins are loose and the pitch drifts.", "condition": "repair", "reviewer": "Marco"},
+  {"visit_id": "V004", "corrected_transcript": "Concert grand tuned to 442 for tomorrow's recital. All octaves are clean.", "condition": "stable", "reviewer": "Marco"},
+  {"visit_id": "V005", "corrected_transcript": null, "condition": "adjust", "reviewer": "Lena"}
+]

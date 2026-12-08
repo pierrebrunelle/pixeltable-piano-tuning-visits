@@ -1,0 +1,6 @@
+pixeltable>=0.7.27
+sqlalchemy
+openai-whisper
+opentelemetry-sdk<1.46
+opentelemetry-exporter-otlp-proto-http<1.46
+opentelemetry-exporter-otlp-proto-grpc<1.46
